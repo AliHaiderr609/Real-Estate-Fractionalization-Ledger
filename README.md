@@ -74,6 +74,7 @@ streamlit run app_dashboard.py
 
 `mint_fractions` locks the property row (`WITH FOR UPDATE`) before checking `tokens_minted + request <= total_tokens`, then updates the pool and ledger in the same transaction. Concurrent mint requests serialize on that row so the pool cannot be over-allocated.
 
+
 ## Yield math
 
 ```
