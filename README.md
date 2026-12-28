@@ -78,6 +78,7 @@ streamlit run app_dashboard.py
 ## Yield math
 
 ```
+
 platform_fee      = rental_income × PLATFORM_FEE_PERCENT / 100
 distributable     = rental_income − platform_fee
 ownership         = holder.token_balance / property.tokens_minted
